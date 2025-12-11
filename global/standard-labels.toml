@@ -1,0 +1,19 @@
+[[labels]]
+name = "bug"
+color = "FF0000"
+description = "Something isn't working"
+
+[[labels]]
+name = "enhancement"
+color = "00FF00"
+description = "New feature or request"
+
+[[labels]]
+name = "bug"
+color = "AA0000"
+description = "Bug (duplicate definition)"
+
+[[labels]]
+name = "documentation"
+color = "0000FF"
+description = "Documentation improvements"
